@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Metadados de codificação, responsividade e apresentação em buscadores/redes sociais. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rosamaria Nascimento | Cloud Engineer Júnior</title>
+<meta name="description" content="Portfólio de Rosamaria Nascimento de Oliveira — Cloud Engineer Júnior, São Paulo.">
+<meta property="og:title" content="Rosamaria Nascimento | Cloud Engineer Júnior">
+<meta property="og:description" content="AWS Certified Cloud Practitioner em transição para Cloud Engineering. Projetos em arquitetura serverless, segurança e IA aplicada.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Atalho exclusivo para navegação por teclado: direciona o foco ao conteúdo principal. -->
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<!-- Cabeçalho fixo: contém identidade, navegação de seções e acesso ao currículo. -->
+<header class="header">
+  <div class="container nav">
+    <a href="#inicio" class="logo"><img src="assets/img/header.png" alt="Logo R" class="logo-img">Rosamaria<span>.</span></a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#certificacoes">Certificações</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <a href="assets/docs/cv-rosamaria.pdf" class="btn btn-primary btn-sm" download>Baixar CV</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Apresentação inicial com vídeo decorativo de fundo e conteúdo acessível sobreposto. -->
+  <section id="inicio" class="hero-banner">
+    <video src="assets/video/galaxy-banner.mp4" class="banner-video" autoplay loop muted playsinline aria-hidden="true"></video>
+    <div class="hero container">
+      <div class="hero-content reveal">
+        <p class="eyebrow">São Paulo, SP · PT nativo </p>
+        <h1>Rosamaria Nascimento de Oliveira</h1>
+        <h2 class="role">Cloud Engineer Júnior </h2>
+        <p class="lead">Em transição de carreira para Cloud Engineering, unindo base em desenvolvimento backend (Python/Java), certificação AWS e experiência prática em arquitetura resiliente, segurança e IA aplicada.</p>
+        <div class="actions">
+          <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+          <a href="assets/docs/cv-rosamaria.pdf" class="btn btn-outline" download>Baixar CV</a>
+        </div>
+      </div>
+    </div>    
+  </section>
+
+  <!-- Resumo profissional e destaques rápidos. -->
+  <section id="sobre" class="section container reveal">
+    <h2 class="section-title">Sobre</h2>
+    <p class="about">Estou em transição de carreira para Cloud Engineering, com base sólida em desenvolvimento backend com Python e Java e certificação AWS Cloud Practitioner. Minha experiência em atendimento crítico na Teleperformance (conta Sephora) fortaleceu minha comunicação clara e a capacidade de resolver problemas sob pressão — habilidades que levo para o dia a dia de infraestrutura e operação em nuvem.</p>
+    <ul class="badges">
+      <li class="badge">AWS Certified Cloud Practitioner</li>
+      <li class="badge">🏆 1º Lugar Hackathon AWS</li>
+      <li class="badge">Transição de Carreira</li>
+    </ul>
+  </section>
+
+  <!-- Tecnologias agrupadas por área de conhecimento. -->
+  <section id="stack" class="section container reveal">
+    <h2 class="section-title">Stack Tecnológico</h2>
+    <div class="stack-grid">
+      <div class="card"><h3>Cloud</h3><ul class="chips" data-chips="AWS EC2,AWS S3,AWS IAM,AWS VPC,AWS Lambda,AWS SQS,AWS WAF,AWS CloudFront,GCP Vertex AI,GCP BigQuery,GCP Cloud Storage"></ul></div>
+      <div class="card"><h3>Linguagens</h3><ul class="chips" data-chips="Python,Java,PHP,SQL,JavaScript,TypeScript"></ul></div>
+      <div class="card"><h3>Ferramentas</h3><ul class="chips" data-chips="Docker,Git,GitHub,APIs REST,LLMs,IaC"></ul></div>
+    </div>
+  </section>
+
+  <!-- Portfólio de projetos, problemas, soluções, responsabilidades e resultados. -->
+  <section id="projetos" class="section container">
+    <h2 class="section-title reveal">Projetos</h2>
+    <div class="projects">
+      <!-- COPIE ESTE BLOCO PARA ADICIONAR UM NOVO PROJETO -->
+      <article class="card project reveal">
+        <div class="diagram" aria-hidden="true"><span>CloudFront</span>→<span>WAF</span>→<span>Lambda</span>→<span>SQS</span>→<span>DynamoDB</span></div>
+        <span class="badge">Projeto em equipe · 🏆 1º Lugar</span>
+        <h3>🏆 Hackathon Future Builders AWS . (Escola da Nuvem) </h3>
+        <dl>
+          <dt>Problema</dt><dd>Website precisava suportar picos altos de acesso com segurança, sem expor portas ou dados, com proteção preventiva e ativa contra DDoS.</dd>
+          <dt>Solução</dt><dd>Arquitetura serverless resiliente e escalável com desacoplamento via filas, observabilidade e segurança por design.</dd>
+          <dt>Meu papel</dt><dd>Modelagem da arquitetura, FinOps (dimensionamento de custos), documentação técnica e desenvolvimento de código.</dd>
+          <dt>Resultado</dt><dd>1º lugar entre os grupos participantes.</dd>
+        </dl>
+        <ul class="chips small" data-chips="Lambda,SQS/DLQ,SNS,WAF,CloudFront,IAM,S3,DynamoDB,X-Ray,Pricing Calculator,IaC"></ul>
+        <div class="actions"><a class="btn btn-primary btn-sm" href="https://docs.google.com/presentation/d/15cyxcrp1Ig7P7ABaoEkYqkv-LW2Fx5a_/edit?usp=sharing&ouid=112652780848211139848&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">Ver Apresentação (Canva)</a><a class="btn btn-outline btn-sm" href="https://github.com/rosamarian-n" target="_blank" rel="noopener noreferrer">Ver no GitHub</a></div>
+      </article>
+
+      <article class="card project reveal">
+        <div class="diagram" aria-hidden="true"><span>Cloud Storage</span>→<span>BigQuery</span>→<span>Vertex AI · RAG</span>→<span>Chat</span></div>
+        <span class="badge">Projeto em equipe · Acadêmico (Soul Code) </span>
+        <h3>🤖 Agente de IA para Sustentabilidade</h3>
+        <dl>
+          <dt>Problema</dt><dd>Responder perguntas sobre sustentabilidade com dados confiáveis, evitando alucinação de LLM, para colaboradores, estudantes e público geral.</dd>
+          <dt>Solução</dt><dd>Pipeline Cloud Storage → BigQuery → Agente LLM com RAG no Vertex AI.</dd>
+          <dt>Meu papel</dt><dd>Criação e integração do RAG, teste de prompts, documentação e front-end do chat.</dd>
+          <dt>Resultado</dt><dd>Agente funcional respondendo com base em dados reais.</dd>
+        </dl>
+        <ul class="chips small" data-chips="GCP,Vertex AI,BigQuery,Cloud Storage,RAG,LLM,Front-end"></ul>
+        <div class="actions"><a class="btn btn-primary btn-sm" href="https://canva.link/el21wrg3ewco1qd" target="_blank" rel="noopener noreferrer">Ver Apresentação (Canva)</a><a class="btn btn-outline btn-sm" href="https://github.com/rosamarian-n" target="_blank" rel="noopener noreferrer">Ver no GitHub</a></div>
+      </article>
+
+      <article class="card project reveal">
+        <div class="diagram" aria-hidden="true"><span>Conteúdo</span>→<span>Google Sites</span>→<span>Testes A11y</span></div>
+        <span class="badge">Projeto voluntário · Individual · Em andamento</span>
+        <h3>🌐 Site ONG Cresca</h3>
+        <dl>
+          <dt>Problema</dt><dd>ONG sem presença digital acessível.</dd>
+          <dt>Solução</dt><dd>Site no Google Sites com foco em acessibilidade, estruturação de conteúdo e testes de acessibilidade.</dd>
+          <dt>Meu papel</dt><dd>Criação do site, estruturação de conteúdo e testes de acessibilidade.</dd>
+          <dt>Status</dt><dd>Em desenvolvimento.</dd>
+        </dl>
+        <ul class="chips small" data-chips="Google Sites,Acessibilidade web"></ul>
+        <div class="actions"><span class="btn btn-outline btn-sm disabled" aria-disabled="true">Ver site (em breve)</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Lista de certificações e credenciais profissionais. -->
+  <section id="certificacoes" class="section container">
+    <h2 class="section-title reveal">Certificações</h2>
+    <ul class="certs">
+      <li class="card cert reveal"><span class="cert-icon" aria-hidden="true">🎖️</span><div><h3>AWS Certified Cloud Practitioner</h3><p>Amazon Web Services · Credly</p><a href="https://www.credly.com/users/rosamaria-nascimento-de-oliveira" target="_blank" rel="noopener noreferrer">Ver credencial →</a></div></li>
+      <li class="card cert reveal"><span class="cert-icon" aria-hidden="true">☁️</span><div><h3>AWS re/Start – Fundamentos Cloud Computing</h3><p>Escola da Nuvem · 300h</p><a href="https://cursos.escoladanuvem.org/credential-validation?credentialId=B5SKDEP1FQTAU" target="_blank" rel="noopener noreferrer">Ver credencial →</a></div></li>
+      <li class="card cert reveal"><span class="cert-icon" aria-hidden="true">🤖</span><div><h3>LLM Inteligência Artificial com foco em Marketing</h3><p>160h</p><a href="https://v.pok.tech/r/a1132524-77f9-4f89-b1e0-1336fbe44666" target="_blank" rel="noopener noreferrer">Ver credencial →</a></div></li>
+      <li class="card cert reveal"><span class="cert-icon" aria-hidden="true">💻</span><div><h3>Programador de Computador</h3><p>400h</p><a href="#" target="_blank" rel="noopener noreferrer">Ver credencial →</a></div></li>
+    </ul>
+  </section>
+
+  <!-- Área de contato com canais diretos e formulário protegido pelo Netlify. -->
+  <section id="contato" class="section container contact reveal">
+    <div>
+      <h2 class="section-title">Contato</h2>
+      <p class="about">Vamos conversar sobre oportunidades em Cloud?</p>
+      <ul class="contact-list">
+        <li>✉️ <a href="mailto:rndo.negocio@gmail.com">rndo.negocio@gmail.com</a></li>
+        <li>📞 <a href="tel:+5511952506322">(11) 95250-6322</a></li>
+        <li>🔗 <a href="#" target="_blank" rel="noopener noreferrer">linkedin.com/in/rosamaria-nascimento</a></li>
+        <li>🐙 <a href="https://github.com/rosamarian-n" target="_blank" rel="noopener noreferrer">github.com/rosamarian-n</a></li>
+      </ul>
+    </div>
+    <form class="card form" name="contato" method="POST" action="/obrigado" data-netlify="true" netlify-honeypot="bot-field">
+      <!-- Campos obrigatórios do Netlify para identificar o formulário enviado. -->
+      <input type="hidden" name="form-name" value="contato">
+      <!-- Campo honeypot oculto: ajuda a bloquear envios automatizados de spam. -->
+      <p hidden><label>Não preencha: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <label for="nome">Nome</label><input id="nome" name="nome" required autocomplete="name">
+      <label for="email">E-mail</label><input id="email" type="email" name="email" required autocomplete="email">
+      <label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+      <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer"><p>© 2026 Rosamaria Nascimento de Oliveira</p></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
